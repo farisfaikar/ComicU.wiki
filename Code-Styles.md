@@ -1,0 +1,13 @@
+- Codebase menggunakan Bahasa Inggris.
+- Code linting menggunakan Prettier.
+- Penamaan git branch adalah sebagai berikut: penulis.nama-halaman_fitur-yang-diedit. (contoh: `faris.contact-us_implement-crud`). Gunakan huruf kecil semua.
+- Penamaan method/variable/attribute/tabel dalam file PHP menggunakan `camelCase` (contoh: `displayColor`).
+- Penamaan class/object menggunakan `PascalCase` (contoh: `InventoryRequest`).
+- Penamaan file/folder menggunakan `kebab-case` (contoh: `logo-square.png`).
+- Penamaan codingan di HTML dan Blade menggunakan huruf kecil semua. (contoh: `<form action=”post”>@method(“put”)</form>`).
+- Penamaan id, class, dll menggunakan kebab-case. (contoh: `<a id=”create-form-link” class=”btn btn-primary”>Create</a>`).
+- Penamaan tabel pada database menggunakan huruf kecil semua dan kata plural. (contoh: `users` bukan `user`). Hal ini mengikuti penamaan otomatis tabel dari Laravel.
+- Gunakan tanda petik dua dan bukan satu. (contoh: `string(“name”)` bukan `string(‘name’)`).
+- Gunakan layouts agar mengurangi code repetition, praktekkan DRY (Don’t Repeat Yourself) dan jangan WET (Write Everything Twice).
+- Frontend menggunakan Tailwind CSS dan component library DaisyUI, aturan penamaan disesuaikan.
+- DILARANG menyingkat nama variable/method/attribute sama sekali (contoh: “desc” tolong ubah menjadi “description”). Kecuali singkatan nama yang sudah standar (contoh: `$i` untuk `$iterator`) atau sudah didiskusikan terlebih dahulu.
